@@ -8,6 +8,6 @@ Tämä on harjoitustyön etusivu
 ### Tiedot
 * Nimimerkki
 * Versionumero X.Y.Z
-* [Linkki vaatimusmäärittelyyn](vaatimusmaarittely.md)
+* [Linkki vaatimusmäärittelyyn](vaatimusmaarittely)
 
 * [testi] (testi-info)
