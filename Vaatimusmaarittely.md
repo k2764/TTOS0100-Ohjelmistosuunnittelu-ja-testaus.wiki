@@ -5,7 +5,7 @@
 
 * [Asiakastarina]()
 * [Sidosryhmät ja profiilikuvaukset]()
-* [Sidosryhmäkuva]()
+* [Sidosryhmäkuva](TTOS0100-Ohjelmistosuunnittelu-ja-testaus/sidosryhmakartta(1).png)
 * [Asiakaspolku]()
 * [Yleinen käyttötapaus]()
 * [Yleiset toiminnalliset vaatimukset]()
