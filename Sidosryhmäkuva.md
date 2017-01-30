@@ -1,1 +1,1 @@
-[sidosryhmäkuva](https://raw.githubusercontent.com/k2764/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/sidosryhmakartta.png)
+[sidosryhmäkuva](https://raw.githubusercontent.com/k2764/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/master/sidosryhmakartta.png)
