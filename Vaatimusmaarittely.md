@@ -5,7 +5,7 @@
 
 * [Asiakastarina]()
 * [Sidosryhmät ja profiilikuvaukset]()
-* [Sidosryhmäkuva](TTOS0100-Ohjelmistosuunnittelu-ja-testaus/sidosryhmakartta(1).png)
+* [Sidosryhmäkuva](https://raw.githubusercontent.com/k2764/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/master/sidosryhmakartta.png)
 * [Asiakaspolku]()
 * [Yleinen käyttötapaus]()
 * [Yleiset toiminnalliset vaatimukset]()
@@ -70,7 +70,7 @@ quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid 
 
 Sidosryhmät tuotteelle x
 
-![Sidosryhmäkuva](https://github.com/k2764/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/sidosryhmakartta(1).png)
+![Sidosryhmäkuva](https://raw.githubusercontent.com/k2764/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/master/sidosryhmakartta.png)
 
 ## Asiakaspolku (Customer Journey)
 
