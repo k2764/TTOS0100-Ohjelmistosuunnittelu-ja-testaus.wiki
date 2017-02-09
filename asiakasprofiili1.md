@@ -3,7 +3,7 @@
 
 ![](https://openclipart.org/image/300px/svg_to_png/22412/nicubunu-Emoticons-Question-face.png&disposition=attachment)
 
-* Iivari Insinööri
+* Teppo-Ilmari Enhrooth
 * Iivari on 23 vuotias tradenomi. 
 * Hän haluaa valmistua JAMKista mahdollisimman nopeasti. Nyt hän on kolmannen vuoden opiskelija ja haluaa valmistua heti.
 
