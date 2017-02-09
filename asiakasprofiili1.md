@@ -16,8 +16,8 @@ Hän asuu Pupuhuhdassa kerrostalossa yksin kolmen kaktuksen kanssa. Hän käy v�
 
 ### Ryhmä/segmentti:
 
-Mahdollinen asiakas
+Opiskelija
 
 ### Välineet ja vehkeet:
 
-Töissä käytössä monipuoliset tietotekniset välineet. Kotona paljon viihde-elektroniikkaa joissa käytetään suoratoistopalveluita. Harrastusmielessä on tehnyt myös joitain kotiautomaatiosovelluksia
+Kotona Macin book air. Kotona paljon viihde-elektroniikkaa joissa käytetään suoratoistopalveluita. Koulussa hän käyttää Microsoftin officea.
