@@ -48,7 +48,10 @@ Pahat hakkerit uhka
 Mahdolliset uhkaajat jotka haluavat murtautua järjestelmään ja varastaa dataa
 
 Vertaisarvioija opiskelija    
-Opiskelija-arvioija on toinen opiskeljia joka arvioi opinnäytetyön
+Opiskelija-arvioija on toinen opiskeljia joka arvioi opinnäytetyön    
+
+Koulutusvastaava    
+Määrää opinnäytetyön ohjaajat    
 
 ## Sidosryhmäkuva (Stakeholder map)
 
