@@ -99,9 +99,9 @@ Palvelun tulee toimia käytettävällä nopeudella vaikka samanaikaisia käyttä
 
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
-| REQ00x | Vaatimus? | Suorituskyky | Kuka vastaa | 
-| REQ00x | Vaatimus? | Suorituskyky | Kuka vastaa | 
-| REQ00x | Vaatimus? | Suorituskyky | Kuka vastaa | 
+| REQ001 | Palveluun tulee voida kirjautua nopeasti n. 5 sek. | Suorituskyky | Kuka vastaa | 
+| REQ002 | Palvelun tulee toimia tarpeeksi nopeasti usealla yhtäaikaisella käyttäjällä | Suorituskyky | Kuka vastaa | 
+| REQ003 | Tiedostojen siirron tulee toimia tarpeeksi nopeasti | Suorituskyky | Kuka vastaa | 
 
 ### Luotettavuus?
 
@@ -112,6 +112,8 @@ Arviointityökalun tulee olla luotettava ja käytettävä.
 | REQ001 | Kirjautujan varmistaminen käyttäjätunnuksilla | Luotettavuus | Kuka vastaa | 
 | REQ002 | Palvelun toiminta tulee varmistaa ainakin Firefox, Google ja Edge selaimilla | Luotettavuus | Kuka vastaa | 
 | REQ003 | Palvelun tulee säilyttää varmuuskopiot datasta | Luotettavuus | Kuka vastaa | 
+| REQ004 | Palvelu voidaan kahdentaa jotta se on käytettävissä verkon virhetilanteissa | Luotettavuus | Kuka vastaa | 
+
 
 
 ### Tietoturva?
@@ -129,19 +131,17 @@ Palvelussa käytettävyys on tärkeää.
 
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
-| REQ00x | Palvelu tulee toimia eri kielillä (Englanti ja Suomi) | Käytettävyys | Kuka vastaa | 
-| REQ00x | Palvelussa tulee ottaa huomioon helppokäyttöisyys | Käytettävyys | Kuka vastaa | 
-| REQ00x |  | Käytettävyys | Kuka vastaa | 
-| REQ00x | Vaatimus? | Käytettävyys | Kuka vastaa | 
-| REQ00x | Vaatimus? | Käytettävyys | Kuka vastaa | 
+| REQ001 | Palvelu tulee toimia eri kielillä (Englanti ja Suomi) | Käytettävyys | Kuka vastaa | 
+| REQ002 | Palvelussa tulee ottaa huomioon helppokäyttöisyys | Käytettävyys | Kuka vastaa | 
+| REQ003 | Käyttöliittymän tulee tukea värisokeita käyttäjiä | Käytettävyys | Kuka vastaa | 
+| REQ004 | Palvelun käyttöliittymän tulee olla selkeä ja yksiselitteinen | Käytettävyys | Kuka vastaa | 
+| REQ005 | Palvelussa tulee olla selkeät ohjeet käyttäjille | Käytettävyys | Kuka vastaa | 
 
 
 ## Palvelu MockUp-prototyyppi
 
 
-qui dolorem ipsum quia dolor sit amet, consectetur, adipisci velit, sed quia non numquam eius modi tempora 
-incidunt ut labore et dolore magnam aliquam quaerat voluptatem. Ut enim ad minima veniam, 
-quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid ex ea commodi consequatur?
+
 
 ![](https://openclipart.org/image/800px/svg_to_png/236916/1452485143.png&disposition=attachment)
 
