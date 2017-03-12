@@ -35,11 +35,11 @@ Timo Aaltonen
 Opiskelija etsii opinnäytetyön tilaajayrityksen ja sopii aiheen, jonka jälkeen hän päivittää opinnäytetyön aiheen järjestelmään. Koulutusvastaava tarkistaa aiheen ja jos hän hyväksyy sen, niin hän määrää työlle kaksi ohjaajaa. Opiskelija tekee opinnäytetyön. Työn valmistuttua hän lisää sen järjestelmään, jonka jälkeen se arvioidaan. Opinnäytetyön arviointiin kuuluu itsearviointi, vertaisarviointi, tilaajayrityksen arviointi, ohjaaja 1 arvioi ja ohjaaja2 arvioi työn. Kun työ on hyväksytty opiskelija voi valmistua.
 
 ## Sidosryhmät (Stakeholders) ja profiilikuvaukset (Profile descriptions)
-Opiskelija
-Opinnäytetyön ohjaajat 1 ja 2
-Opinnäytetyön tilaajayritys
-Pahat hakkerit uhka
-Vertaisarvioija opiskelija
+Opiskelija    
+Opinnäytetyön ohjaajat 1 ja 2    
+Opinnäytetyön tilaajayritys   
+Pahat hakkerit uhka    
+Vertaisarvioija opiskelija    
 
 ## Sidosryhmäkuva (Stakeholder map)
 
