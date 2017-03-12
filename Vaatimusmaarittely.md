@@ -36,10 +36,19 @@ Insinööriopiskelija Yrjö Vatanen aikoo tehdä opinnäytetyön Googlelle jossa
 
 ## Sidosryhmät (Stakeholders) ja profiilikuvaukset (Profile descriptions)
 Opiskelija    
-Opinnäytetyön ohjaajat 1 ja 2    
+Tekee opinnäytetyön joka järjestelmässä arvioidaan
+
+Opinnäytetyön ohjaaja 1 Opinnäytetyön ohjaaja 2       
+Ohjaavat opiskelijaa opinnäytetyön tekemisessä sekä arvioivat työtä    
+ 
 Opinnäytetyön tilaajayritys   
+Arvioi työtä yrityksen perspektiivistä ja antaa palautetta    
+
 Pahat hakkerit uhka    
+Mahdolliset uhkaajat jotka haluavat murtautua järjestelmään ja varastaa dataa
+
 Vertaisarvioija opiskelija    
+Opiskelija-arvioija on toinen opiskeljia joka arvioi opinnäytetyön
 
 ## Sidosryhmäkuva (Stakeholder map)
 
