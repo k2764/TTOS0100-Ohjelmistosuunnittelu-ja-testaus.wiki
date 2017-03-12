@@ -5,7 +5,7 @@ Yleiskuvaus	Opinnäytetyö ladataan järjestelmään
 
 ## Kuva
 
-![](https://raw.githubusercontent.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/master/images/Actor%20ja%20case.png)
+![](https://raw.githubusercontent.com/k2764/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/master/kayttotapaus1.png)
 
 
 
