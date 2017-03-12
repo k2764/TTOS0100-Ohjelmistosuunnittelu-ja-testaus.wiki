@@ -63,6 +63,10 @@ Sidosryhmät arviointityökalulle
 | REQ003 | Järjestelmän tulee olla käytettävyydeltään helppo | Mikä osa-alue | Kuka vastaa | 
 | REQ004 | Opinnäytetöitä saavat nähdä vain tahot jotka ovat oikeutettuja siihen | Mikä osa-alue | Kuka vastaa | 
 | REQ005 | Arvioinnin tulee olla suoraviivaista käyttöliittymässä | Mikä osa-alue | Kuka vastaa | 
+| REQ006 | Palvelun tulee tukea eri tiedostomuotoja (docx, pdf...) | Mikä osa-alue| Kuka vastaa | 
+
+
+
 
 
 ## Yleiset käyttötapaukset (General Use Cases)
@@ -86,6 +90,8 @@ Palvelun toiminnallisia vaatimuksia.
 | GENREQ007 | Opinnäytetyö pitää pystyä poistamaan järjestelmästä | Mikä osa-alue | Kuka vastaa | 
 | GENREQ008 | Ohjaajia pitää pystyä myös vaihtamaan | Mikä osa-alue | Kuka vastaa |
 | GENREQ009 | Ilmoitus arvioinnin loppuunsaattamisesta | Mikä osa-alue | Kuka vastaa |  
+| GENREQ010 | Palvelusta tulee voida tulostaa helposti dokumentteja | Luotettavuus | Kuka vastaa | 
+
 
 
 
@@ -110,7 +116,7 @@ Arviointityökalun tulee olla luotettava ja käytettävä.
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
 | REQ001 | Kirjautujan varmistaminen käyttäjätunnuksilla | Luotettavuus | Kuka vastaa | 
-| REQ002 | Palvelun toiminta tulee varmistaa ainakin Firefox, Google ja Edge selaimilla | Luotettavuus | Kuka vastaa | 
+| REQ002 | Palvelun toiminta tulee varmistaa ainakin Firefox, Chrome, Edge ja Safari selaimilla | Luotettavuus | Kuka vastaa | 
 | REQ003 | Palvelun tulee säilyttää varmuuskopiot datasta | Luotettavuus | Kuka vastaa | 
 | REQ004 | Palvelu voidaan kahdentaa jotta se on käytettävissä verkon virhetilanteissa | Luotettavuus | Kuka vastaa | 
 
@@ -136,6 +142,8 @@ Palvelussa käytettävyys on tärkeää.
 | REQ003 | Käyttöliittymän tulee tukea värisokeita käyttäjiä | Käytettävyys | Kuka vastaa | 
 | REQ004 | Palvelun käyttöliittymän tulee olla selkeä ja yksiselitteinen | Käytettävyys | Kuka vastaa | 
 | REQ005 | Palvelussa tulee olla selkeät ohjeet käyttäjille | Käytettävyys | Kuka vastaa | 
+| REQ006 | Palvelu tukee yleisimpiä mobiililaitteita | Luotettavuus | Kuka vastaa | 
+
 
 
 ## Palvelu MockUp-prototyyppi
