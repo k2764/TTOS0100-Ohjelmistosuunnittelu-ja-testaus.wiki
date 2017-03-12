@@ -85,7 +85,7 @@ Sidosryhmät arviointityökalulle
 
 xxx
 
-![](https://openclipart.org/image/800px/svg_to_png/28058/cfry-Use-Case.png&disposition=attachment)
+![](https://github.com/k2764/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/wiki/K%C3%A4ytt%C3%B6tapaus-1)
 
 
 ## Palveluun liittyvät toiminnalliset vaatimukset (Functional Requirements)
