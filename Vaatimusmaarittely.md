@@ -85,7 +85,7 @@ Sidosryhmät arviointityökalulle
 
 xxx
 
-![](https://github.com/k2764/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/wiki/K%C3%A4ytt%C3%B6tapaus-1)
+![Käyttötapaus1](https://github.com/k2764/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/wiki/K%C3%A4ytt%C3%B6tapaus-1)
 
 
 ## Palveluun liittyvät toiminnalliset vaatimukset (Functional Requirements)
