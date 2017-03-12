@@ -109,7 +109,6 @@ Palvelun toiminnallisia vaatimuksia.
 
 ## Palveluun liittyvät ei-toiminnalliset vaatimukset (Non Functional Requirements)
 
-xxx
 
 ### Suorituskyky? (Performance)
 
@@ -120,6 +119,9 @@ Palvelun tulee toimia käytettävällä nopeudella vaikka samanaikaisia käyttä
 | REQ001 | Palveluun tulee voida kirjautua nopeasti n. 5 sek. | Suorituskyky | Kuka vastaa | 
 | REQ002 | Palvelun tulee toimia tarpeeksi nopeasti usealla yhtäaikaisella käyttäjällä | Suorituskyky | Kuka vastaa | 
 | REQ003 | Tiedostojen siirron tulee toimia tarpeeksi nopeasti | Suorituskyky | Kuka vastaa | 
+
+
+
 
 ### Luotettavuus?
 
@@ -142,7 +144,9 @@ Palvelun tulee olla hyvin tietoturvallinen koska se saattaa sisältää yrityste
 | REQ001 | Salatut viestit e-maileissa| Tietoturva | Kuka vastaa | 
 | REQ002 | Ainoastaan oikeutetut henkilöt saavat muokata ja nähdä arviointeja, sekä töitä| Tietoturva | Kuka vastaa | 
 | REQ003 | Tulee toimia HTTPS-yteydellä | Tietoturva | Kuka vastaa | 
-| REQ004 | Väliaikaiset tunnukset vertais- ja tilaaja-arvoijille | Tietoturva | Kuka vastaa | 
+| REQ004 | Väliaikaiset tunnukset vertais- ja tilaaja-arvoijille | Tietoturva | Kuka vastaa |    
+| REQ005 | Palvelun tietoturvapäivitykset ajan tasalla | Suorituskyky | Kuka vastaa | 
+| REQ006 | Session aikakatkaisu järkevässä ajassa (15 min.) | Tietoturva | Kuka vastaa | 
 
 ### Käytettävyys
 Palvelussa käytettävyys on tärkeää.
