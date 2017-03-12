@@ -58,11 +58,11 @@ Sidosryhmät arviointityökalulle
 
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
-| REQ001 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| REQ002 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| REQ003 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| REQ004 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| REQ005 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
+| REQ001 | Järjestelmän tulee olla aina käytettävissä vähintään työaikoina | Mikä osa-alue | Kuka vastaa | 
+| REQ002 | Järjestelmän tietoturvan tulee olla riittävän hyvä (kirjautuminen ainoastaan JAMK-verkosta ja VPN) | Mikä osa-alue | Kuka vastaa | 
+| REQ003 | Järjestelmän tulee olla käytettävyydeltään helppo | Mikä osa-alue | Kuka vastaa | 
+| REQ004 | Opinnäytetöitä saavat nähdä vain tahot jotka ovat oikeutettuja siihen | Mikä osa-alue | Kuka vastaa | 
+| REQ005 | Arvioinnin tulee olla suoraviivaista käyttöliittymässä | Mikä osa-alue | Kuka vastaa | 
 
 
 ## Yleiset käyttötapaukset (General Use Cases)
