@@ -56,16 +56,13 @@ Sidosryhmät arviointityökalulle
 
 ## Tuotteen yleisiä vaatimuksia ja rajoituksia (General Requirements and restrictions)
 
-
-
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
-| GENREQ001 | Käyttäjän Asiotunnuksilla kirjautuminen | kirjautuminen | JAMK-it | 
-| GENREQ002 | Opinnäytetyön lähettäminen järjestelmään | tiedostonsiirto | Kuka vastaa | 
-| GENREQ003 | Arvioijien määritteleminen opinnäytetyölle | arviointi | Kuka vastaa | 
-| GENREQ004 | Arviointien kirjaaminen järjestelmään | arviointi | Kuka vastaa | 
-| GENREQ005 | Viestien lähetys käyttäjien kesken | Mikä osa-alue | Kuka vastaa | 
-
+| REQ001 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
+| REQ002 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
+| REQ003 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
+| REQ004 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
+| REQ005 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
 
 
 ## Yleiset käyttötapaukset (General Use Cases)
@@ -76,16 +73,20 @@ xxx
 
 
 ## Palveluun liittyvät toiminnalliset vaatimukset (Functional Requirements)
-
-xxx
+Palvelun toiminnallisia vaatimuksia.
 
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
-| REQ001 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| REQ002 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| REQ003 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| REQ004 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| REQ005 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
+| GENREQ001 | Käyttäjän tunnuksilla kirjautuminen | kirjautuminen | JAMK-it | 
+| GENREQ002 | Opinnäytetyö pitää pystyä lähettämään järjestelmään | tiedostonsiirto | Kuka vastaa | 
+| GENREQ003 | Arvioijien määritteleminen opinnäytetyölle | arviointi | Kuka vastaa | 
+| GENREQ004 | Arviointien kirjaaminen järjestelmään | arviointi | Kuka vastaa | 
+| GENREQ005 | Viestien lähetys käyttäjien kesken | Mikä osa-alue | Kuka vastaa | 
+| GENREQ006 | Palvelu ilmoittaa opinnäytetyön lisäämisestä järjestelmään | Mikä osa-alue | Kuka vastaa | 
+| GENREQ007 | Opinnäytetyö pitää pystyä poistamaan järjestelmästä | Mikä osa-alue | Kuka vastaa | 
+| GENREQ008 | Ohjaajia pitää pystyä myös vaihtamaan | Mikä osa-alue | Kuka vastaa |
+| GENREQ009 | Ilmoitus arvioinnin loppuunsaattamisesta | Mikä osa-alue | Kuka vastaa |  
+
 
 
 ## Palveluun liittyvät ei-toiminnalliset vaatimukset (Non Functional Requirements)
@@ -104,41 +105,33 @@ Palvelun tulee toimia käytettävällä nopeudella vaikka samanaikaisia käyttä
 
 ### Luotettavuus?
 
-Arviointityökalun tulee olla luotettava ja tietoturvallinen.
+Arviointityökalun tulee olla luotettava ja käytettävä.
 
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
-| REQ00x | Kirjautuminen asiotunnuksilla | Luotettavuus | Kuka vastaa | 
-| REQ00x | Vaatimus? | Luotettavuus | Kuka vastaa | 
-| REQ00x | Vaatimus? | Luotettavuus | Kuka vastaa | 
+| REQ001 | Kirjautujan varmistaminen käyttäjätunnuksilla | Luotettavuus | Kuka vastaa | 
+| REQ002 | Palvelun toiminta tulee varmistaa ainakin Firefox, Google ja Edge selaimilla | Luotettavuus | Kuka vastaa | 
+| REQ003 | Palvelun tulee säilyttää varmuuskopiot datasta | Luotettavuus | Kuka vastaa | 
 
 
 ### Tietoturva?
-
-qui dolorem ipsum quia dolor sit amet, consectetur, adipisci velit, sed quia non numquam eius modi tempora 
-incidunt ut labore et dolore magnam aliquam quaerat voluptatem. Ut enim ad minima veniam, 
-quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid ex ea commodi consequatur?
+Palvelun tulee olla hyvin tietoturvallinen koska se saattaa sisältää yritysten liiketoimintakriittistä materiaalia sekä henkilötietoja.
 
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
-| REQ00x | Vaatimus? | Tietoturva | Kuka vastaa | 
-| REQ00x | Vaatimus? | Tietoturva | Kuka vastaa | 
-| REQ00x | Vaatimus? | Tietoturva | Kuka vastaa | 
-| REQ00x | Vaatimus? | Tietoturva | Kuka vastaa | 
-| REQ00x | Vaatimus? | Tietoturva | Kuka vastaa | 
-| REQ00x | Vaatimus? | Tietoturva | Kuka vastaa | 
+| REQ001 | Salatut viestit e-maileissa| Tietoturva | Kuka vastaa | 
+| REQ002 | Ainoastaan oikeutetut henkilöt saavat muokata ja nähdä arviointeja, sekä töitä| Tietoturva | Kuka vastaa | 
+| REQ003 | Tulee toimia HTTPS-yteydellä | Tietoturva | Kuka vastaa | 
+| REQ004 | Väliaikaiset tunnukset vertais- ja tilaaja-arvoijille | Tietoturva | Kuka vastaa | 
 
 ### Käytettävyys
-
-qui dolorem ipsum quia dolor sit amet, consectetur, adipisci velit, sed quia non numquam eius modi tempora 
-incidunt ut labore et dolore magnam aliquam quaerat voluptatem. Ut enim ad minima veniam, 
-quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid ex ea commodi consequatur?
+Palvelussa käytettävyys on tärkeää.
 
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
-| REQ00x | Vaatimus? | Käytettävyys | Kuka vastaa | 
-| REQ00x | Vaatimus? | Käytettävyys | Kuka vastaa | 
-| REQ00x | Vaatimus? | Käytettävyys | Kuka vastaa | 
+| REQ00x | Palvelu tulee toimia eri kielillä (Englanti ja Suomi) | Käytettävyys | Kuka vastaa | 
+| REQ00x | Palvelussa tulee ottaa huomioon helppokäyttöisyys | Käytettävyys | Kuka vastaa | 
+| REQ00x |  | Käytettävyys | Kuka vastaa | 
 | REQ00x | Vaatimus? | Käytettävyys | Kuka vastaa | 
 | REQ00x | Vaatimus? | Käytettävyys | Kuka vastaa | 
 
