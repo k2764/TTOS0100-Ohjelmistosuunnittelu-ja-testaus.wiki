@@ -51,7 +51,7 @@ Vertaisarvioija opiskelija
 Opiskelija-arvioija on toinen opiskeljia joka arvioi opinnäytetyön    
 
 Koulutusvastaava    
-Määrää opinnäytetyön ohjaajat    
+Määrää opinnäytetyön ohjaajat ja hyväksyy opinnäytetyön aiheen    
 
 ## Sidosryhmäkuva (Stakeholder map)
 
