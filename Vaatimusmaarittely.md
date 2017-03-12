@@ -63,7 +63,7 @@ Sidosryhmät arviointityökalulle
 
 
 
-![](https://openclipart.org/image/800px/svg_to_png/17266/berteh-flow-diagram-symbols.png&disposition=attachment)
+![](https://github.com/k2764/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/aasiakaspolkuopiskelija.png)
 
 
 ## Tuotteen yleisiä vaatimuksia ja rajoituksia (General Requirements and restrictions)
