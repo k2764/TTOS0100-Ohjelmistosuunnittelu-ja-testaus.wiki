@@ -4,7 +4,7 @@
 ![](https://openclipart.org/image/300px/svg_to_png/22412/nicubunu-Emoticons-Question-face.png&disposition=attachment)
 
 * Iivari Outolampi
-* Iivari on 23 vuotias tradenomi. 
+* Iivari on 23 vuotias insinööriopiskelija. 
 * Hän haluaa valmistua JAMKista mahdollisimman nopeasti. Nyt hän on kolmannen vuoden opiskelija ja haluaa valmistua heti.
 
 Iivarilla ei ole töitä tällä hetkellä mutta hän on saamassa R-kioskilta myyjän paikan. Iivari harrastaa kutomista.
