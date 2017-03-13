@@ -14,7 +14,7 @@ Hän asuu Kuokkalassa yksin. Työn takia hän on paljon töissä eikä hänellä
 
 ### Ryhmä/segmentti:
 
-Opiskelija
+Opiskelija-arvioija
 
 ### Välineet ja vehkeet:
 
