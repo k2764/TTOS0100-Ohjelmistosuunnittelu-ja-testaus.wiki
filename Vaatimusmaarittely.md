@@ -163,7 +163,7 @@ Palvelussa käytettävyys on tärkeää.
 
 
 ## Palvelu MockUp-prototyyppi
-Prototyyppi näkymiä Fluidui:ssa
+Prototyyppinäkymiä Fluidui:ssa
 https://www.fluidui.com/editor/live/livePreview/cF9ob1d3N0tIVDRrejNJSlRUQUlDSEc4UWg1VkUzQTVzdg==
 
 
