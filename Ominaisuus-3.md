@@ -25,7 +25,7 @@ Käyttötapaus
 
 Saharinen on tehnyt esiversion joka sopii hyvin arvostelulomakkeen malliksi
 
-![](http://student.labranet.jamk.fi/~sahka/ont/feedback_generator_amk.php)
+![](https://github.com/k2764/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/arviointilomake.PNG)
 
 
 ### Ominaisuuteen liittyvät toiminnalliset vaatimukset
