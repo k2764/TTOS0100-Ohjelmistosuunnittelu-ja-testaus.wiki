@@ -163,11 +163,8 @@ Palvelussa käytettävyys on tärkeää.
 
 
 ## Palvelu MockUp-prototyyppi
-
-
-
-
-!https://www.fluidui.com/editor/live/livePreview/cF9ob1d3N0tIVDRrejNJSlRUQUlDSEc4UWg1VkUzQTVzdg==
+Prototyyppi näkymiä Fluidui:ssa
+https://www.fluidui.com/editor/live/livePreview/cF9ob1d3N0tIVDRrejNJSlRUQUlDSEc4UWg1VkUzQTVzdg==
 
 
 ## Tärkeimmät tunnistetut ominaisuudet (Features)
