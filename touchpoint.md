@@ -1,0 +1,1 @@
+![Touchpoint](https://raw.githubusercontent.com/k2764/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/master/touchpoint.png)
