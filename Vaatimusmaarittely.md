@@ -167,7 +167,7 @@ Palvelussa käytettävyys on tärkeää.
 
 
 
-![](https://openclipart.org/image/800px/svg_to_png/236916/1452485143.png&disposition=attachment)
+![Mockuppi fluid-ui:ssa](https://www.fluidui.com/editor/live/livePreview/cF9ob1d3N0tIVDRrejNJSlRUQUlDSEc4UWg1VkUzQTVzdg==)
 
 
 ## Tärkeimmät tunnistetut ominaisuudet (Features)
