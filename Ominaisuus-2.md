@@ -5,7 +5,7 @@
 
 ### Kuvaus
 
-Opinnäytetyöjärjestelmään voidaan kirjautua sisään Asio-tunnuksilla. Koska kaikilla käyttäjillä on jo tunnukset Asio-järjestelmään.
+Opinnäytetyöjärjestelmään voidaan kirjautua sisään Asio-tunnuksilla. Koska melkein kaikilla käyttäjillä on jo tunnukset Asio-järjestelmään. Yritysarvioijille voidaan luoda aikarajatut tunnukset järjestelmään.
 
 
 ### Tärkeimmät ominaisuusten liittyvät käyttötapaukset (Use Cases)
