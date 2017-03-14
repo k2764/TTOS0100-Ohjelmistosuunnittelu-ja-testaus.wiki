@@ -36,7 +36,7 @@ Saharinen on tehnyt esiversion joka sopii hyvin arvostelulomakkeen malliksi
 ### Ominaisuuteen liittävät ei-toiminnalliset vaatimukset
 
 * Arvioinnin valmistuttua siitä lähetetään ilmoitus sähköpostilla
-* 
+* Opiskelija saa arvioinnista keskiarvon
 
 ### Ominaisuuteen liittyvät rajaukset
 
