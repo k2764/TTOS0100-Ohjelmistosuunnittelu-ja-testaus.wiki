@@ -1,4 +1,4 @@
-# Ominaisuus Opinnäytetyön siirtäminen järjestelmään
+# Ominaisuus opinnäytetyön siirtäminen järjestelmään
 
 * Ominaisuuden vastuuhenkilö: Timo Aaltonen
 * Status (Ehdotus/Hyväksytty/Hylätty)
