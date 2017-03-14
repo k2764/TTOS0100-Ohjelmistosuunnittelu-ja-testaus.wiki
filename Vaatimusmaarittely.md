@@ -196,7 +196,7 @@ https://www.fluidui.com/editor/live/livePreview/cF9ob1d3N0tIVDRrejNJSlRUQUlDSEc4
 
 ### Yleinen sijoittelunäkymä (Deployment diagram )
 
-![](https://openclipart.org/image/800px/svg_to_png/17266/berteh-flow-diagram-symbols.png&disposition=attachment)
+
 
 
 # Arkkitehtuuriin/teknologiaan liityvät vaatimukset
@@ -215,7 +215,7 @@ https://www.fluidui.com/editor/live/livePreview/cF9ob1d3N0tIVDRrejNJSlRUQUlDSEc4
 
 ER-kaavio
 
-![](https://openclipart.org/image/800px/svg_to_png/17266/berteh-flow-diagram-symbols.png&disposition=attachment)
+
 
 
 # Testauksen vaatimukset (Testing requirements)
