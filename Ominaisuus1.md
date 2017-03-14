@@ -12,7 +12,7 @@ Opinnäytetyö on dokumentti joka siirretään opinnäytetyöjärjestelmään. O
 
 Käyttötapaus 1
 
-* [Use Case 1](https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing/blob/master/käyttötapaus1)
+* [Use Case 1](https://github.com/k2764/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/wiki/K%C3%A4ytt%C3%B6tapaus-1)
 
 
 
