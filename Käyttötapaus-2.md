@@ -21,6 +21,7 @@ Yleiskuvaus	Opinnäytetyö on valmis opettajan arvosteltavaksi opettaja täyttä
   * rooli 1	Opiskelija	oikeus lukea opettajien arvioinnit
   * rooli 2	Opettaja arvioija 1 ja 2	Luku- ja arvioinnin kirjoitusoikeus
   * rooli 3	Vertaisarvioija		arvioinnin kirjoitusoikeus
+  * rooli 4     Yritysarvioija         arvioinnin kirjoitusoikeus
 
 ### Esitiedot/ehdot	
 
