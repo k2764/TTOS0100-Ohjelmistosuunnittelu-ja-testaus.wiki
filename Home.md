@@ -1,4 +1,4 @@
-###Welcome to the TTOS0100-Ohjelmistosuunnittelu-ja-testaus wiki!
+### Welcome to the TTOS0100-Ohjelmistosuunnittelu-ja-testaus wiki!
 
 TTOS0100 Kurssin harjoitustyö HT0  
 Tämä on harjoitustyön etusivu  
@@ -10,4 +10,3 @@ Tämä on harjoitustyön etusivu
 * Versionumero 0.1
 * [Linkki vaatimusmäärittelyyn](vaatimusmaarittely)
 
-* [testi] (testi-info)
