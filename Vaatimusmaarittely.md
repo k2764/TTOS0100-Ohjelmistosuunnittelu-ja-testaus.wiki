@@ -83,7 +83,7 @@ Sidosryhmät arviointityökalulle
 
 ## Yleiset käyttötapaukset (General Use Cases)
 
-![Käyttötapaus1](K%C3%A4ytt%C3%B6tapaus-1)
+[Käyttötapaus1](K%C3%A4ytt%C3%B6tapaus-1)
 
 
 ## Palveluun liittyvät toiminnalliset vaatimukset (Functional Requirements)
