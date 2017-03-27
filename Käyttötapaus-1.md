@@ -1,4 +1,4 @@
-#Käyttötapaus 1 opinnäytetyön lataaminen järjestelmään
+# Käyttötapaus 1 opinnäytetyön lataaminen järjestelmään
 
 
 Yleiskuvaus	Opinnäytetyö ladataan järjestelmään
@@ -10,7 +10,7 @@ Yleiskuvaus	Opinnäytetyö ladataan järjestelmään
 
 
 
-###Laatija	Timo Aaltonen.
+### Laatija	Timo Aaltonen.
 
   * Päiväys / Versio	12.3.2017 V0.01.
   * Prosessi	Opinnäytetyön lataaminen järjestelmään.
