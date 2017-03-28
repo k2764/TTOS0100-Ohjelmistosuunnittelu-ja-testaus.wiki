@@ -162,7 +162,7 @@ Palvelussa käytettävyys on tärkeää.
 
 ## Palvelu MockUp-prototyyppi
 
-![Mockup](https://raw.githubusercontent.com/k2764/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/master/mockupall.jpeg)
+![Mockup](https://raw.githubusercontent.com/k2764/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/master/mockupall.jpg)
 Prototyyppinäkymiä Fluidui:ssa
 https://www.fluidui.com/editor/live/livePreview/cF9ob1d3N0tIVDRrejNJSlRUQUlDSEc4UWg1VkUzQTVzdg==
 
