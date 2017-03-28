@@ -1,7 +1,7 @@
 # Ominaisuus 2 sisään kirjautuminen tunnuksilla
 
 * Ominaisuuden vastuuhenkilö: Timo Aaltonen
-* Status (Ehdotus/Hyväksytty/Hylätty)
+* Status (Hyväksytty)
 
 ### Kuvaus
 
