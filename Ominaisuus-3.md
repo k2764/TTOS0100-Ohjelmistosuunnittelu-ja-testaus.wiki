@@ -1,7 +1,7 @@
 # Ominaisuus 3 Arviointilomake    
 
 * Ominaisuuden vastuuhenkilö: Timo Aaltonen
-* Status (Ehdotus/Hyväksytty/Hylätty)
+* Status (Hyväksytty)
 
 ### Kuvaus
 
@@ -17,7 +17,7 @@ Käyttötapaus
 
 ### Mahdolliset käyttäjätarinat (User Storys)
 
-* _Käyttäjänä haluan,  että voin käyttää samoja arviointikriteereitä helposti mahdollisimman monessa opinnäytetyössä_
+* _Käyttäjänä haluan, että voin käyttää samoja arviointikriteereitä helposti mahdollisimman monessa opinnäytetyössä_
 
 
 
