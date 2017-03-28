@@ -34,12 +34,12 @@ Käyttötapaus 1
 
 ### Ominaisuuteen liittävät ei-toiminnalliset vaatimukset
 
-* Tiedoston siirto ei saa kestää yli tuntia
-* 
+* Tiedoston siirto ei saa kestää liian kauan
+* Tiedoston siirron tulee toimia nettiselaimesta helposti
 
 ### Ominaisuuteen liittyvät rajaukset
 
-* Dokumenttiversioita saa olla järjestelmässä 5 per käyttäjä
+* Dokumenttiversioita saa olla järjestelmässä 25 per käyttäjä
 
 
 ### Ominaisuuuteen liittyävät testitapaukset
