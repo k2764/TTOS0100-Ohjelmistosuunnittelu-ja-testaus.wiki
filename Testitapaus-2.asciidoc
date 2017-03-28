@@ -37,7 +37,8 @@ Askel ja odotettu tulos
  
 ### Huomioitava testin aikana
 
-* Käyttäjällä tulee olla oikea salasana ja käyttäjätunnus 
+* Käyttäjällä tulee olla oikea salasana ja käyttäjätunnus
+* Kirjautumisen tulee ehdottomasti käyttää salattua yhteyttä
 
 ### Testin lopputilanne (End-State)
 
