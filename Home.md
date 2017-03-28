@@ -2,7 +2,7 @@
 
 TTOS0100 Kurssin harjoitustyö HT0  
 Tämä on harjoitustyön etusivu  
-# Opinnäytetyö-palvelun vaatimusmäärittely  
+# Opinnäytetyöpalvelun arvioinnin vaatimusmäärittely  
 ![](http://twentyfirstlegion.com/wp-content/uploads/sites/12/2014/05/Sammy-L.jpg)
 
 ### Tiedot
