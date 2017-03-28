@@ -1,0 +1,46 @@
+### Testitapaus ID  : TCID5
+
+  * Testitapauksen suunnittelija: Timo Aaltonen
+  * Testitapauksen hyväksyjä: Keijo Kiljunen
+  * Luontipvm : 06.03.2017
+
+### Päivityshistoria
+
+* versio 0.1 - 06.03.2017 - Timo- testitapaus luotu
+
+### Testitapauksen kuvaus
+
+Testataan heräteviestiä joka lähetetään arvioijille sähköpostilla kun työ on valmis arivoitavaksi
+
+### Lähde testille
+
+[käyttötapaus 2](https://github.com/k2764/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/wiki/Käyttötapaus-2)
+
+### Alkutilanne (Pre-state): 
+
+* Opinnäytetyö on valmis arvioitavaksi
+* Arvoijat on merkitty arvioijiksi kyseiseen opinnäytetyöhön
+
+
+### Testiaskeleet (Test Steps)
+
+
+Askel ja odotettu tulos
+ 1. KV kirjautuu järjestelmään
+ 2. Opinnäytetyö merkitään valmiiksi arvioitavaksi järjestelmässä
+ 3. Järjestelmä lähettää sähköpostilla viestin ja mahdollisen linkin valmiista työstä arvioitavaksi kaikille arvioijille
+ 4. Viesti arviointimahdollisuudesta saapuu jokaiselle arvioijalle 
+ 
+### Huomioitava testin aikana
+
+* Arvoijien tulee olla merkitty järjestelmään kyseiseen opinnäytetyöhön arvioijiksi
+* Etteivät roskapostisuodattimet estä viestejä
+
+### Testin lopputilanne (End-State)
+
+* Kaikki arviointiin osallistuvat saavat viestin ja pääsevät arvioimaan työn
+
+### Testin "tuomio"/tulos (Pass/Fail Criteria):
+
+* PASS: Kaikki arvioijat jotka arvioivat työtä saavat viestin
+* FAIL: Kaikki tai jotkut arvioijat eivät saa viestiä
