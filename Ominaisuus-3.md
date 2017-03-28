@@ -46,7 +46,7 @@ Saharinen on tehnyt esiversion joka sopii hyvin arvostelulomakkeen malliksi
 
 | Testi  | Testin lähde  | Kuka vastaa  |
 |:-: | :-:|:-:|
-| [Testitapaus 3](https://github.com/k2764/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/wiki/Testitapaus-3)  | Use Case 3 |  |  |
+| [Testitapaus 3](https://github.com/k2764/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/wiki/Testitapaus-3)  | Use Case 2 |  |  |
 
 
 
