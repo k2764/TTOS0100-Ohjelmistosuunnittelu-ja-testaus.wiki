@@ -1,0 +1,50 @@
+### Testitapaus ID  : TCID4
+
+  * Testitapauksen suunnittelija: Timo Aaltonen
+  * Testitapauksen hyväksyjä: Veikko Vennamo
+  * Luontipvm : 1.1.2017
+
+### Päivityshistoria
+* versio 0.1 - 01.01.2017 - Timo- testitapaus luotu
+* versio 0.2 - 12.02.2017 - Timo- testitapaus tarkastettu
+
+### Testitapauksen kuvaus
+
+Testataan palvelun sisäänkirjautumista yleisimpiä hyökkäyksiä vastaan 
+
+### Lähde testille
+
+[ominaisuus 2](https://github.com/k2764/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/wiki/Ominaisuus-2)
+
+### Alkutilanne (Pre-state): 
+
+* Tulee olla kirjautuneena ulos järjestelmästä
+* Palvelun toiminnan tulee alkutilanteessa olla normaalitilassa
+
+
+### Testiaskeleet (Test Steps)
+
+
+Askel ja odotettu tulos
+
+ 1. Hyökkääjä hyökkää järjestelmän kirjautumissivulle bruteforcella
+ 2. Hyökkääjä testaa yleisiä haavoittuvuuksia kirjautumissivustoon
+ 3. Hyökkääjä kokeilee erilaisia SQL-injectioneita
+ 4. Hyökkääjä yrittää kuunnella järjestelmään tulevaa liikennettä ja varastaa sitä
+ 5. Hyökkääjä käyttää palvelunestohyökkäystä kirjautumissivustoon
+ 6. Hyökkääjä yrittää kaapata istuntoja
+ 
+ 
+ 
+### Huomioitava testin aikana
+
+* Sivustoa testatessa tulee ottaa huomioon että ei rikota lakia
+
+### Testin lopputilanne (End-State)
+
+* Hyökkääjä ei ole päässyt kirjautumaan järjestelmään, eikä ole saanut varastettua tietoa ja järjestelmä on edelleen toiminnassa
+
+### Testin "tuomio"/tulos (Pass/Fail Criteria):
+
+* PASS: Sivusto kestää hyökkäykset hyvin
+* FAIL: Hyökkääjä saa luottamuksellista tietoa/kaataa palvelun/pääsee kirjautumaan sisään
