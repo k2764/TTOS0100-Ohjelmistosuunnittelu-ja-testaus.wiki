@@ -10,13 +10,11 @@
 
 ### Testitapauksen kuvaus
 
-Mitä pyritään tarkistamaan/testaamaan?
+Testataan opinnäytetyön siirtämistä palveluun.
 
 ### Lähde testille
 
-Minkä pohjalta testi on suunniteltu?
-
-* vaatimus,ominaisuus,
+[ominaisuus 1] (https://github.com/k2764/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/wiki/Ominaisuus-1)
 
 ### Alkutilanne (Pre-state): 
 
