@@ -1,0 +1,49 @@
+### Testitapaus ID  : TCID2
+
+  * Testitapauksen suunnittelija: Timo Aaltonen
+  * Testitapauksen hyväksyjä: Keijo Kiljunen
+  * Luontipvm : 28.03.2017
+
+### Päivityshistoria
+
+* versio 0.1 - 12.03.2017 - Timo- testitapaus luotu
+
+### Testitapauksen kuvaus
+
+Testataan kirjautumista palveluun.
+
+### Lähde testille
+
+[ominaisuus 1](https://github.com/k2764/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/wiki/Ominaisuus-2)
+
+### Alkutilanne (Pre-state): 
+
+* Tulee olla kirjautuneena ulos järjestelmästä
+* Käyttäjällä tulee olla voimassaolevat tunnukset järjestelmään
+
+
+### Testiaskeleet (Test Steps)
+
+
+Askel ja odotettu tulos
+
+ 1. Käyttäjä navigoi järjestelmän kirjautumissivulle selaimella onnistuneesti
+ 2. Käyttäjä kirjoittaa käyttäjätunnuksen käyttäjätunnuskenttään
+ 3. Käyttäjä kirjoittaa salasanansa salasanakenttään 
+ 4. Käyttäjä painaa kirjaudu sisään näppäintä
+ 5. Käyttäjä pääsee järjestelmän pääsivulle
+ 
+ 
+ 
+### Huomioitava testin aikana
+
+* Käyttäjällä tulee olla oikea salasana ja käyttäjätunnus 
+
+### Testin lopputilanne (End-State)
+
+* Käyttäjä on kirjautunut järjestelmään onnistuneesti ja päässyt järjestelmän pääsivulle
+
+### Testin "tuomio"/tulos (Pass/Fail Criteria):
+
+* PASS: Käyttäjä onnistuu kirjautumaan sisään
+* FAIL: Kirjautuminen järjestelmään ei onnistu 
