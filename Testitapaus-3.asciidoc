@@ -1,0 +1,51 @@
+### Testitapaus ID  : TCID3
+
+  * Testitapauksen suunnittelija: Timo Aaltonen
+  * Testitapauksen hyväksyjä: Karri Kivi
+  * Luontipvm : 21.03.2017
+
+### Päivityshistoria
+
+* versio 0.2 - 13.03.2017 - Timo- testitapaus luotu
+
+### Testitapauksen kuvaus
+
+Testataan arviointilomakkeen toimivuutta
+
+### Lähde testille
+
+[ominaisuus 3](https://github.com/k2764/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/wiki/Ominaisuus-3)
+
+### Alkutilanne (Pre-state): 
+
+* Käyttäjän tulee olla kirjautuneena järjestelmään
+* Käyttäjällä tulee olla voimassaolevat tunnukset järjestelmään
+* Käyttäjällä tulee olla lupa arvoida työ
+
+
+### Testiaskeleet (Test Steps)
+
+
+Askel ja odotettu tulos
+
+ 1. Käyttäjä avaa arviointilomakkeen
+ 2. Arvointilomake tulee näkyviin
+ 3. Käyttäjä voi valita lomakkeesta haluamansa arvosanat
+ 4. Käyttäjä arvioi lomakkeesta kaikki kohdat
+ 5. Käyttäjä painaa valmis nappia kun arvointi on valmis
+ 
+ 
+ 
+### Huomioitava testin aikana
+
+* Käyttäjällä tulee olla kaikki lomakkeen kentät täytettynä jotta hän voi lähettää arvioinnin
+
+
+### Testin lopputilanne (End-State)
+
+* Käyttäjä on saanut täytettyä arvostelulomakkeen ja tallennettua arvostelun järjestelmään
+
+### Testin "tuomio"/tulos (Pass/Fail Criteria):
+
+* PASS: Käyttäjä täyttää arviointilomakkeen onnistuneesti ja saa sen tallennettua
+* FAIL: Lomakkeen täyttäminen ja tallentaminen ei onnistu
