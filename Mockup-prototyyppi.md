@@ -1,1 +1,2 @@
-[Mock-up](https://www.fluidui.com/editor/live/livePreview/cF9ob1d3N0tIVDRrejNJSlRUQUlDSEc4UWg1VkUzQTVzdg==)
+[Mock-up](https://www.fluidui.com/editor/live/livePreview/cF9ob1d3N0tIVDRrejNJSlRUQUlDSEc4UWg1VkUzQTVzdg==)   
+https://raw.githubusercontent.com/k2764/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/master/mockupall.JPG
