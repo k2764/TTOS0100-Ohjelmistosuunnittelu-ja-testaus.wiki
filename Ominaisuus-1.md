@@ -46,7 +46,7 @@ Käyttötapaus 1
 
 | Testi  | Testin lähde  | Kuka vastaa  |
 |:-: | :-:|:-:|
-| [Testitapaus 1](https://github.com/k2764/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/wiki/Testitapaus-1)  | Use Case 1  |  |
+| [Testitapaus 1](https://github.com/k2764/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/wiki/Testitapaus1)  | Use Case 1  |  |
 
 
 
