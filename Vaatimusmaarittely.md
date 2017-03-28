@@ -32,7 +32,7 @@ Timo Aaltonen
 
 ## Asiakastarina
 
-Insinööriopiskelija Yrjö Vatanen aikoo tehdä opinnäytetyön Googlelle jossa hän oli harjottelussa 9kk ja sopii aiheen yrityksen opiskelijavastaavan kanssa. Tämän jälkeen hän päivittää opinnäytetyön aiheen arviointijärjestelmään. Koulutusvastaava tarkistaa aiheen ja hän hyväksyy sen ja hän osoittaa työlle kaksi ohjaajaa. Yrjö tekee opinnäytetyötä 12 kuukautta ja arvioi itse sen olevan valmis. Työn valmistuttua hän lisää sen järjestelmään, jonka jälkeen se arvioidaan. Opinnäytetyön arviointiin kuuluu itsearviointi, vertaisarviointi, tilaajayrityksen arviointi, ohjaaja 1 arvioi ja ohjaaja2 arvioi työn. Kun työ on hyväksytty Yrjö voi valmistua.
+Insinööriopiskelija Iivari Outolampi aikoo tehdä opinnäytetyön Googlelle jossa hän oli harjottelussa 9kk ja sopii aiheen yrityksen opiskelijavastaavan kanssa. Tämän jälkeen hän päivittää opinnäytetyön aiheen arviointijärjestelmään. Koulutusvastaava tarkistaa aiheen ja hän hyväksyy sen ja hän osoittaa työlle kaksi ohjaajaa. Iivari tekee opinnäytetyötä 12 kuukautta ja sitä arvioidaan versio versiolta valmiinpaan suuntaan. Työn valmistuttua 0.99 versioon hän lisää sen järjestelmään, jonka jälkeen se arvioidaan lopullisemmin. Opinnäytetyön arviointiin kuuluu itsearviointi, vertaisarviointi, tilaajayrityksen arviointi, ohjaaja 1 arvioi ja ohjaaja2 arvioi työn. Kun työ on hyväksytysti arvioitu ja kieliasu on tarkastattu Iivari voi valmistua.
 
 ## Sidosryhmät (Stakeholders) ja profiilikuvaukset (Profile descriptions)
 Opiskelija    
