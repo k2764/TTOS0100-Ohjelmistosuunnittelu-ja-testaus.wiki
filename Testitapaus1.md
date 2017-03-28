@@ -14,34 +14,40 @@ Testataan opinnäytetyön siirtämistä palveluun.
 
 ### Lähde testille
 
-[ominaisuus 1] (https://github.com/k2764/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/wiki/Ominaisuus-1)
+[ominaisuus 1](https://github.com/k2764/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/wiki/Ominaisuus-1)
 
 ### Alkutilanne (Pre-state): 
 
-* Mitä pitää olla valmiina ennen testin suorittamista?
+* Tulee olla kirjautuneena sisään palveluun.
+* Tulee olla dokumentti joka lähettää.
+* Tulee olla internetyhteys
+* Tulee olla nettiselain
 
 ### Testiaskeleet (Test Steps)
 
 
 Askel ja odotettu tulos
 
- 1. Step 
- 1. Step 
- 1. Step 
- 1. Step 
- 1. Step 
- 1. Step 
- 1. Step 
- 1. Step 
+ 1. Käyttäjä navigoi järjestelmän kirjautumissivulle selaimella
+ 2. Käyttäjä kirjautuu sisään käyttäjätunnuksella ja salasanalla
+ 3. Käyttäjä siirtyy valikosta dokumentin lähettämiseen
+ 4. Käyttäjä painaa lähetä dokumentti painiketta
+ 5. Käyttäjä valitsee dokumentin jonka lähettää järjestelmään
+ 6. Järjestelmä näyttää tiedostonsiirron etenemisen ja kerttoo onnistuneesta lähetyksestä
+ 7. Lähetetty dokumentti näkyy järjestelmässä
+ 
  
 ### Huomioitava testin aikana
 
-* Huomio 1
+* Tiedoston on oltava dokumentti. 
+* Tiedoston koko ei saa olla liian iso
+* 
 
 ### Testin lopputilanne (End-State)
 
+* Dokumentti on onnistuneesti lähetetty järjestelmään
 
 ### Testin "tuomio"/tulos (Pass/Fail Criteria):
 
-* PASS: 
-* FAIL: 
+* PASS: Dokumentin lähetys onnistuu 
+* FAIL: Dokumentin lähetys järjestelmään ei onnistu 
