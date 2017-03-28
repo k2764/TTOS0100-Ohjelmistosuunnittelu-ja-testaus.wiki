@@ -28,7 +28,7 @@ Testataan heräteviestiä joka lähetetään arvioijille sähköpostilla kun ty�
 Askel ja odotettu tulos
  1. KV kirjautuu järjestelmään
  2. Opinnäytetyö merkitään valmiiksi arvioitavaksi järjestelmässä
- 3. Järjestelmä lähettää sähköpostilla viestin ja mahdollisen linkin valmiista työstä arvioitavaksi kaikille arvioijille
+ 3. Järjestelmä lähettää sähköpostilla viestin ja mahdollisen linkin valmiista työstä arvioitavaksi kaikille    arvioijille
  4. Viesti arviointimahdollisuudesta saapuu jokaiselle arvioijalle 
  
 ### Huomioitava testin aikana
