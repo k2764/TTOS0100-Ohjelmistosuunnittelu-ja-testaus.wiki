@@ -14,7 +14,7 @@ Testataan kirjautumista palveluun.
 
 ### Lähde testille
 
-[ominaisuus 1](https://github.com/k2764/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/wiki/Ominaisuus-2)
+[ominaisuus 2](https://github.com/k2764/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/wiki/Ominaisuus-2)
 
 ### Alkutilanne (Pre-state): 
 
