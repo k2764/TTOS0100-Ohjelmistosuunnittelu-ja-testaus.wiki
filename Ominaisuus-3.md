@@ -5,7 +5,7 @@
 
 ### Kuvaus
 
-Arviointikriteerilomake joka on nopea ja helppokäyttöinen opettajan tarvitsee vain valita oikeat vaihtoehdot lomakkeesta.
+Arviointikriteerilomake joka on nopea ja helppokäyttöinen arvostelijan tarvitsee vain valita oikeat vaihtoehdot lomakkeesta.
 
 ### Tärkeimmät ominaisuusten liittyvät käyttötapaukset (Use Cases)
 
