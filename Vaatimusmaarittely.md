@@ -6,7 +6,7 @@
 * [Asiakastarina](https://github.com/k2764/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/wiki/vaatimusmaarittely#asiakastarina)
 * [Sidosryhmät ja profiilikuvaukset]()
 * [Sidosryhmäkuva](https://raw.githubusercontent.com/k2764/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/master/sidosryhmakartta.png)
-* [Asiakaspolku]()
+* [Asiakaspolku](https://github.com/k2764/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/wiki/vaatimusmaarittely#asiakaspolku)
 * [Yleinen käyttötapaus]()
 * [Yleiset toiminnalliset vaatimukset]()
 * [Yleiset ei-toiminnalliset vaatimukset]()
