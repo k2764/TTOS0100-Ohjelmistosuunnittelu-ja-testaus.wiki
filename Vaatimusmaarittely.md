@@ -4,17 +4,14 @@
 ## Sisällysluettelo
 
 * [Asiakastarina](https://github.com/k2764/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/wiki/vaatimusmaarittely#asiakastarina)
-* [Sidosryhmät ja profiilikuvaukset]()
-* [Sidosryhmäkuva](https://raw.githubusercontent.com/k2764/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/master/sidosryhmakartta.png)
-* [Asiakaspolku](https://github.com/k2764/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/wiki/vaatimusmaarittely#asiakaspolku)
-* [Yleinen käyttötapaus]()
-* [Yleiset toiminnalliset vaatimukset]()
-* [Yleiset ei-toiminnalliset vaatimukset]()
-* [Palvelu MockUp]()
-* [Tärkeimmät ominaisuudet]()
-* [Julkaisun suunnitelma]()
-* [Palvelun/ohjelmiston arkkitehtuuri]()
-* [Testaus ja laadunvarmistus]()
+* [Sidosryhmät ja profiilikuvaukset](https://github.com/k2764/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/wiki/vaatimusmaarittely#sidosryhm%C3%A4t-stakeholders-ja-profiilikuvaukset-profile-descriptions)
+* [Sidosryhmäkuva](https://github.com/k2764/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/wiki/vaatimusmaarittely#sidosryhm%C3%A4kuva-stakeholder-map)
+* [Asiakaspolku](https://github.com/k2764/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/wiki/vaatimusmaarittely#asiakaspolku-customer-journey)
+* [Yleinen käyttötapaus](https://github.com/k2764/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/wiki/vaatimusmaarittely#yleiset-k%C3%A4ytt%C3%B6tapaukset-general-use-cases)
+* [Yleiset toiminnalliset vaatimukset](https://github.com/k2764/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/wiki/vaatimusmaarittely#palveluun-liittyv%C3%A4t-toiminnalliset-vaatimukset-functional-requirements)
+* [Yleiset ei-toiminnalliset vaatimukset](https://github.com/k2764/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/wiki/vaatimusmaarittely#suorituskyky-performance)
+* [Palvelu MockUp](https://github.com/k2764/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/wiki/vaatimusmaarittely#palvelu-mockup-prototyyppi)
+* [Tärkeimmät ominaisuudet](https://github.com/k2764/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/wiki/vaatimusmaarittely#t%C3%A4rkeimm%C3%A4t-tunnistetut-ominaisuudet-features)
 * [Lähteet]()
 
 ## Johdatus
